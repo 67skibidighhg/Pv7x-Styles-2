@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pv7x_styles",
+  "version": "${version}",
+  "name": "Pv7x Styles",
+  "description": "A customizable cosmetics and resource-pack menu.",
+  "authors": ["Pv7x"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.pv7x.styles.Pv7xStylesClient"]
+  },
+  "mixins": ["pv7x_styles.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
